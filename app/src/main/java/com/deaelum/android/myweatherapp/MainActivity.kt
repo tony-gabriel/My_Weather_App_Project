@@ -28,6 +28,7 @@ class MainActivity : ComponentActivity() {
                     NavGraph(
                         navController = navController,
                         modifier = Modifier.padding(innerPadding)
+
                     )
                 }
             }
