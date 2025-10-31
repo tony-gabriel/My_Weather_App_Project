@@ -33,7 +33,7 @@ class HomeViewModel @Inject constructor(
 
     private fun loadFavCity() {
         viewModelScope.launch {
-            _state.value = state.value.copy(isLoading = true)
+            _state.value = _state.value.copy(isLoading = true)
             try {
                 val cityName = getFavoriteCityUseCase()
                 _state.value = _state.value.copy(
